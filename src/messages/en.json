@@ -56,7 +56,7 @@
         "stack": ["React", "Spring Boot", "TypeScript", "Tailwind CSS", "Supabase", "Docker", "Vercel", "Render"],
         "year": "2026",
         "github": "https://github.com/devikerhdez/ProyectiFinCiclo",
-        "live": "http://proyectos2dam.duckdns.org:8081",
+        "live": "https://proyecto-inter-modular-app-caf.vercel.app",
         "preview": "Demo-caf.hevc.mp4"
       },
       {
@@ -66,11 +66,21 @@
         "stack": ["React", "Spring Boot", "TypeScript", "Tailwind CSS", "Docker", "PostgreSQL", "Linux", "Nginx"],
         "year": "2026",
         "github": "https://github.com/devikerhdez/CRM_LUGAR_PROD",
-        "live": "https://nexus-ui.design",
+        "live": "https://crm-lugar.vercel.app",
         "preview": "demo-crm-lugar.hevc.mp4"
       },
       {
         "id": 3,
+        "name": "Hidden_Repo",
+        "description": "A a full native app with the typical swipe system u can find new interesting content.",
+        "stack": ["React native", "nodejs", "Typescript", "Tailwind CSS", "PostgreSQL"],
+        "year": "2026",
+        "github": "https://github.com/devikerhdez/Hidden_Repo",
+        "live": "none",
+        "preview": "demo-hidden.hevc.mp4"
+      },
+      {
+        "id": 4,
         "name": "D'Agenda",
         "description": "A web app that functions as a virtual planner, with a classic reminders and notifications system since not all people adapt to those implemented by modern systems.",
         "stack": ["React", "Go", "TypeScript", "Tailwind CSS", "PostgreSQL", "Docker", "Linux", "Nginx"],
@@ -80,7 +90,7 @@
         "preview": "demo-dagenda.hevc.mp4"
       },
       {
-        "id": 4,
+        "id": 5,
         "name": "Iker Hernández Santana - Portfolio",
         "description": "Portfolio built with React, TypeScript, Tailwind CSS and Vite. In addition to having the functionality to switch between English and Spanish.",
         "stack": ["Tailwind CSS", "Vite", "React", "TypeScript"],

@@ -56,21 +56,31 @@
         "stack": ["React", "Spring Boot", "TypeScript", "Tailwind CSS", "Supabase", "Docker", "Vercel", "Render"],
         "year": "2026",
         "github": "https://github.com/devikerhdez/ProyectiFinCiclo",
-        "live": "http://proyectos2dam.duckdns.org:8081/",
+        "live": "https://proyecto-inter-modular-app-caf.vercel.app",
         "preview": "Demo-caf.hevc.mp4"
       },
       {
         "id": 2,
-        "name": "CRM de LU(G)AR GESTIÓN CULTURAL",
+        "name": "LU(G)AR GESTIÓN CULTURAL CRM",
         "description": "Realización de un CRM para la gestión completa de la actividad de la empresa, desde 0 con multiples modulos desarrollados como fichaje con geolocalizacion, conexión con api externa para obtención de contratos de sevicios interesantes para la empresa, etc.",
         "stack": ["React", "Spring Boot", "TypeScript", "Tailwind CSS", "Docker", "PostgreSQL", "Linux", "Nginx"],
         "year": "2026",
         "github": "https://github.com/devikerhdez/CRM_LUGAR_PROD",
-        "live": "https://nexus-ui.design",
+        "live": "https://crm-lugar.vercel.app",
         "preview": "demo-crm-lugar.hevc.mp4"
       },
       {
         "id": 3,
+        "name": "Hidden_Repo",
+        "description": "Una app completamente nativa con el típico sistema de swipe para descubrir nuevo contenido interesante.",
+        "stack": ["React native", "nodejs", "Typescript", "Tailwind CSS", "PostgreSQL"],
+        "year": "2026",
+        "github": "https://github.com/devikerhdez/Hidden_Repo",
+        "live": "none",
+        "preview": "demo-hidden.hevc.mp4"
+      },
+      {
+        "id": 4,
         "name": "D'Agenda",
         "description": "Una app web que funciona como agenda virtual, con un sistema de recordatorios y notificaciones clásico ya que no todos se terminan de hacer a las que implementan los sistemas modernos.",
         "stack": ["React", "Go", "TypeScript", "Tailwind CSS", "PostgreSQL", "Docker", "Linux", "Nginx"],
@@ -80,7 +90,7 @@
         "preview": "demo-dagenda.hevc.mp4"
       },
       {
-        "id": 4,
+        "id": 5,
         "name": "Iker Hernández Santana - Portfolio",
         "description": "Portfolio realizado con React, TypeScript, Tailwind CSS, Vite. Además de tener la funcionalidad de cambiar entre inglés y español.",
         "stack": ["Tailwind CSS", "Vite", "React", "TypeScript"],

@@ -54,13 +54,14 @@ export default function VideoPreviewModal({
 
   // Handle auto-hiding controls
   const resetControlsTimeout = useCallback(() => {
+    setShowControls(true);
     if (controlsTimeoutRef.current) {
       window.clearTimeout(controlsTimeoutRef.current);
     }
     controlsTimeoutRef.current = window.setTimeout(() => {
       setShowControls(false);
       setShowSpeedMenu(false);
-    }, 2500);
+    }, 3500);
   }, []);
 
   const togglePlay = useCallback(() => {
@@ -77,11 +78,29 @@ export default function VideoPreviewModal({
       } else if (e.key === ' ') {
         e.preventDefault();
         togglePlay();
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        if (videoRef.current) {
+          const newTime = Math.max(0, videoRef.current.currentTime - 5);
+          videoRef.current.currentTime = newTime;
+          setCurrentTime(newTime);
+          setShowControls(true);
+          resetControlsTimeout();
+        }
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        if (videoRef.current) {
+          const newTime = Math.min(videoRef.current.duration || 100, videoRef.current.currentTime + 5);
+          videoRef.current.currentTime = newTime;
+          setCurrentTime(newTime);
+          setShowControls(true);
+          resetControlsTimeout();
+        }
       }
     };
     window.addEventListener('keydown', handleKeyDown);
     return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [isOpen, onClose, togglePlay]);
+  }, [isOpen, onClose, togglePlay, resetControlsTimeout]);
 
   // Handle auto-hiding controls effect
   useEffect(() => {
@@ -100,9 +119,14 @@ export default function VideoPreviewModal({
     setCurrentTime(videoRef.current.currentTime);
   };
 
+  const [isVertical, setIsVertical] = useState(false);
+
   const handleLoadedMetadata = () => {
     if (!videoRef.current) return;
     setDuration(videoRef.current.duration);
+    if (videoRef.current.videoWidth && videoRef.current.videoHeight) {
+      setIsVertical(videoRef.current.videoHeight > videoRef.current.videoWidth);
+    }
   };
 
   const handleSeek = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -220,7 +244,11 @@ export default function VideoPreviewModal({
             onTimeUpdate={handleTimeUpdate}
             onLoadedMetadata={handleLoadedMetadata}
             onEnded={() => setIsPlaying(false)}
-            className="max-h-[75vh] max-w-[90vw] aspect-video object-contain"
+            className={`object-contain transition-all duration-300 ${
+              isVertical 
+                ? 'h-[80vh] max-h-[82vh] w-auto max-w-[90vw] rounded-2xl shadow-2xl border border-white/10' 
+                : 'max-h-[78vh] max-w-[92vw] aspect-video'
+            }`}
             playsInline
           />
 
@@ -245,6 +273,13 @@ export default function VideoPreviewModal({
             initial={{ y: 50, opacity: 0 }}
             animate={{ y: showControls ? 0 : 100, opacity: showControls ? 1 : 0 }}
             transition={{ duration: 0.3 }}
+            onMouseEnter={() => {
+              if (controlsTimeoutRef.current) window.clearTimeout(controlsTimeoutRef.current);
+              setShowControls(true);
+            }}
+            onMouseLeave={() => {
+              if (isPlaying) resetControlsTimeout();
+            }}
             className="absolute bottom-0 inset-x-0 bg-linear-to-t from-black/95 via-black/80 to-transparent px-4 sm:px-6 pb-4 sm:pb-6 pt-8 sm:pt-10 flex flex-col gap-3 sm:gap-4 z-10 pointer-events-auto"
           >
             {/* Timeline slider */}
