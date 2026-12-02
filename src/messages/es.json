@@ -98,6 +98,14 @@
         "github": "https://github.com/devikerhdez/Portfolio_Iker_Hdez",
         "live": "https://devikerhdez.github.io",
         "preview": "portfolio_special"
+      },
+      {
+        "id": 6,
+        "name": "Opostudy Guardia Civil",
+        "description": "Plataforma web de preparación de oposiciones con IA desarrollada por cuenta propia que genera resúmenes Map-Reduce y preguntas tipo test de 4 opciones a partir de los 23 temas del temario oficial (1.378 páginas segmentadas en 696 fragmentos jurídicos), con corrección inmediata citando el artículo aplicable. Integra Google Gemini, un pipeline de 9 filtros anti-alucinaciones con deduplicación SHA-256 y un simulador de examen con el baremo oficial (+1,00 acierto, -0,33 fallo).",
+        "stack": ["Angular 18", "Tailwind CSS", "FastAPI", "Python", "SQLAlchemy", "Alembic", "SQLite", "Supabase", "PostgreSQL", "Google Gemini"],
+        "year": "2026",
+        "preview": "demo-opostudy.hevc.mp4"
       }
     ]
   },
@@ -105,11 +113,11 @@
     "title": "TECNOLOGÍAS",
     "stack": {
       "title": "Stack",
-      "items": ["Java", "Spring Boot", "React", "JavaScript", "TypeScript", "Express", "PHP", "Laravel", "GitHub", "Tailwind CSS", "PostgreSQL", "MongoDB", "Supabase", "Linux", "Nginx", "Agentes de IA"]
+      "items": ["Java", "Spring Boot", "React", "Angular", "JavaScript", "TypeScript", "Express", "PHP", "Laravel", "Python", "GitHub", "Tailwind CSS", "PostgreSQL", "MongoDB", "Supabase", "Linux", "Nginx", "Agentes de IA"]
     },
     "knowledge": {
       "title": "Conocimiento",
-      "items": ["Python", "Docker", "Go", "Kotlin"]
+      "items": ["Docker", "Go", "Kotlin"]
     },
     "interested": {
       "title": "Interesado",

@@ -9,6 +9,7 @@ import cafeVideo from '../assets/Demo-caf.hevc.mp4';
 import crmVideo from '../assets/demo-crm-lugar.hevc.mp4';
 import agendaVideo from '../assets/demo-dagenda.hevc.mp4';
 import hiddenVideo from '../assets/demo-hidden.hevc.mp4';
+import opostudyVideo from '../assets/demo-opostudy.hevc.mp4';
 
 interface Project {
   id: number;
@@ -31,6 +32,7 @@ const videoMap: Record<string, string> = {
   'demo-crm-lugar.hevc.mp4': crmVideo,
   'demo-dagenda.hevc.mp4': agendaVideo,
   'demo-hidden.hevc.mp4': hiddenVideo,
+  'demo-opostudy.hevc.mp4': opostudyVideo,
 };
 
 export default function ProjectCard({ project, index }: ProjectCardProps) {

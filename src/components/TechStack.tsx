@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import { 
-  FaJava, FaReact, FaJs, FaPhp, FaLaravel, FaPython, FaRobot
+  FaJava, FaReact, FaAngular, FaJs, FaPhp, FaLaravel, FaPython, FaRobot
 } from 'react-icons/fa';
 import { 
   SiSpringboot, SiTypescript, SiExpress, SiGithub, SiTailwindcss, SiGo, SiKubernetes, SiCplusplus, SiPostgresql, SiMongodb, SiSupabase,  SiNginx, SiKotlin
@@ -18,6 +18,7 @@ const iconMap: Record<string, { icon: React.ComponentType<IconComponentProps>, c
   "Java": { icon: FaJava, color: "#ed8b00" },
   "Spring Boot": { icon: SiSpringboot, color: "#6db33f" },
   "React": { icon: FaReact, color: "#61dbfb" },
+  "Angular": { icon: FaAngular, color: "#dd0031" },
   "JavaScript": { icon: FaJs, color: "#f7df1e" },
   "TypeScript": { icon: SiTypescript, color: "#3178c6" },
   "Express": { icon: SiExpress, color: "#ffffff" },
@@ -43,8 +44,8 @@ const iconMap: Record<string, { icon: React.ComponentType<IconComponentProps>, c
     useOriginal: true 
   },
   "Nginx": { icon: SiNginx, color: "#049b04" },
-  // Knowledge
   "Python": { icon: FaPython, color: "#3776ab" },
+  // Knowledge
   "Docker": { 
     icon: (props: IconComponentProps) => (
       <img 
